@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Exp4.srcs/sources_1/new/ASM.vhd" \
+"../../../../Exp4.srcs/sim_1/new/ASM1_td.vhd" \
+
+# Do not sort compile order
+nosort
